@@ -43,7 +43,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Pay interval is explicit; base-vs-total composition needs confirmation before benchmark inclusion.",
-    "missingChecks": 62,
+    "missingChecks": 63,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -91,7 +91,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Pay interval is explicit; base-vs-total composition needs confirmation before benchmark inclusion.",
-    "missingChecks": 62,
+    "missingChecks": 63,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -145,7 +145,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Structured salary found but period or currency is ambiguous. Conversion is withheld.",
-    "missingChecks": 27,
+    "missingChecks": 28,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -203,7 +203,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Structured salary found but period or currency is ambiguous. Conversion is withheld.",
-    "missingChecks": 27,
+    "missingChecks": 28,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -257,7 +257,7 @@
     "exactTitle": false,
     "reviewRequired": false,
     "reviewReason": null,
-    "missingChecks": 27,
+    "missingChecks": 28,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -315,7 +315,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Structured salary found but period or currency is ambiguous. Conversion is withheld.",
-    "missingChecks": 27,
+    "missingChecks": 28,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -374,7 +374,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Structured salary found but period or currency is ambiguous. Conversion is withheld.",
-    "missingChecks": 27,
+    "missingChecks": 28,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -421,7 +421,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Pay interval is explicit; base-vs-total composition needs confirmation before benchmark inclusion.",
-    "missingChecks": 62,
+    "missingChecks": 63,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -466,7 +466,7 @@
     "salaryVerifiedAt": null,
     "postedAt": "2026-09-16T19:56:23-04:00",
     "firstSeenAt": "2026-10-20T16:33:42Z",
-    "lastSeenAt": "2026-12-16T01:15:36Z",
+    "lastSeenAt": "2026-12-16T16:00:11Z",
     "listingStatus": "Open in feed",
     "statusNote": "Present in the public job feed at the last successful source check.",
     "collection": "automatic",
@@ -527,7 +527,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Potential free-text pay; manual verification of amount, period and base-vs-total is needed.",
-    "missingChecks": 7,
+    "missingChecks": 8,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -569,7 +569,7 @@
     "salaryVerifiedAt": null,
     "postedAt": "2026-09-30T19:40:07-04:00",
     "firstSeenAt": "2026-10-20T16:33:42Z",
-    "lastSeenAt": "2026-12-16T01:15:36Z",
+    "lastSeenAt": "2026-12-16T16:00:11Z",
     "listingStatus": "Open in feed",
     "statusNote": "Present in the public job feed at the last successful source check.",
     "collection": "automatic",
@@ -625,7 +625,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Possible free-text compensation. Review the original page; no amount has been inferred or published.",
-    "missingChecks": 63,
+    "missingChecks": 64,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -677,7 +677,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Potential free-text pay; manual verification of amount, period and base-vs-total is needed.",
-    "missingChecks": 41,
+    "missingChecks": 42,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -719,7 +719,7 @@
     "salaryVerifiedAt": null,
     "postedAt": "2026-09-16T19:39:30-04:00",
     "firstSeenAt": "2026-10-20T16:33:42Z",
-    "lastSeenAt": "2026-12-16T01:15:36Z",
+    "lastSeenAt": "2026-12-16T16:00:11Z",
     "listingStatus": "Open in feed",
     "statusNote": "Present in the public job feed at the last successful source check.",
     "collection": "automatic",
@@ -775,7 +775,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Possible free-text compensation. Review the original page; no amount has been inferred or published.",
-    "missingChecks": 63,
+    "missingChecks": 64,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -828,7 +828,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Potential free-text pay; manual verification of amount, period and base-vs-total is needed.",
-    "missingChecks": 14,
+    "missingChecks": 15,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -870,7 +870,7 @@
     "salaryVerifiedAt": null,
     "postedAt": "2026-09-16T19:21:16-04:00",
     "firstSeenAt": "2026-10-20T16:33:42Z",
-    "lastSeenAt": "2026-12-16T01:15:36Z",
+    "lastSeenAt": "2026-12-16T16:00:11Z",
     "listingStatus": "Open in feed",
     "statusNote": "Present in the public job feed at the last successful source check.",
     "collection": "automatic",
@@ -926,7 +926,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Possible free-text compensation. Review the original page; no amount has been inferred or published.",
-    "missingChecks": 63,
+    "missingChecks": 64,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -977,11 +977,11 @@
     "sourceUrl": "https://apply.workable.com/j/24692B9569",
     "extraUrl": "",
     "evidenceMethod": "Public ATS record; rule-based extraction. No salary estimates.",
-    "evidenceDate": "2026-12-14",
+    "evidenceDate": "2026-12-16",
     "salaryVerifiedAt": null,
     "postedAt": "2026-10-15",
     "firstSeenAt": "2026-10-20T16:33:42Z",
-    "lastSeenAt": "2026-12-14T22:45:39Z",
+    "lastSeenAt": "2026-12-16T16:00:11Z",
     "listingStatus": "Open in feed",
     "statusNote": "Present in the public job feed at the last successful source check.",
     "collection": "automatic",
@@ -1042,7 +1042,7 @@
     "exactTitle": false,
     "reviewRequired": false,
     "reviewReason": null,
-    "missingChecks": 28,
+    "missingChecks": 29,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -1093,7 +1093,7 @@
     "exactTitle": false,
     "reviewRequired": true,
     "reviewReason": "Potential free-text pay; manual verification of amount, period and base-vs-total is needed.",
-    "missingChecks": 41,
+    "missingChecks": 42,
     "origin": "Automatic public ATS collection"
   },
   {
@@ -1135,7 +1135,7 @@
     "salaryVerifiedAt": null,
     "postedAt": "2026-10-01T10:37:08-04:00",
     "firstSeenAt": "2026-10-29T11:33:20Z",
-    "lastSeenAt": "2026-12-16T01:15:36Z",
+    "lastSeenAt": "2026-12-16T16:00:11Z",
     "listingStatus": "Open in feed",
     "statusNote": "Present in the public job feed at the last successful source check.",
     "collection": "automatic",
