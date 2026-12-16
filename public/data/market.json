@@ -3,9 +3,9 @@
   "meta": {
     "product": "Knowledge Engineering | Market Observatory",
     "preparedAt": "2026-10-20",
-    "publishedAt": "2026-12-14T22:45:39Z",
-    "lastAttemptAt": "2026-12-14T22:45:39Z",
-    "lastSuccessfulCollectionAt": "2026-12-14T22:45:39Z",
+    "publishedAt": "2026-12-16T01:15:36Z",
+    "lastAttemptAt": "2026-12-16T01:15:36Z",
+    "lastSuccessfulCollectionAt": "2026-12-16T01:15:36Z",
     "lastContentChangeAt": "2026-11-19T14:28:08Z",
     "automationActivated": true,
     "repositoryUrl": "https://github.com/iHaya-7/ke-market-observatory",
@@ -17,7 +17,7 @@
     "initialDatasetNote": "13 imported salary references and 8 Saudi saved postings. Sources differ in verification and availability; see individual records.",
     "lastRunSummary": {
       "reviewItems": 32,
-      "sourcesOK": 6,
+      "sourcesOK": 4,
       "sourcesTotal": 6,
       "newRecords": 0,
       "changes": 0
@@ -27,16 +27,16 @@
     "rates": {
       "SAR": 1,
       "USD": 3.75,
-      "GBP": 4.827435,
-      "EUR": 4.032735
+      "GBP": 4.809542,
+      "EUR": 4.024858
     },
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": "https://frankfurter.dev/",
     "label": "Frankfurter reference rates, cross-converted through the configured USD/SAR assumption.",
     "usdSar": 3.75,
     "usdSarBasis": "Fixed conversion assumption inherited from the original reference. Review periodically.",
     "status": "Updated",
-    "lastAttemptAt": "2026-12-14T22:45:39Z",
+    "lastAttemptAt": "2026-12-16T01:15:36Z",
     "error": null
   },
   "records": [
@@ -322,7 +322,7 @@
       "salaryBasis": "unknown",
       "salaryBasisVerified": false,
       "reviewReason": "Verify whether this disclosed amount is base salary or total compensation using the original employer posting.",
-      "missingChecks": 26
+      "missingChecks": 27
     },
     {
       "id": "KE-006",
@@ -380,7 +380,7 @@
       "salaryBasis": "unknown",
       "salaryBasisVerified": false,
       "reviewReason": "Verify whether this disclosed amount is base salary or total compensation using the original employer posting.",
-      "missingChecks": 26
+      "missingChecks": 27
     },
     {
       "id": "KE-007",
@@ -1230,7 +1230,7 @@
       "exactTitle": false,
       "reviewRequired": true,
       "reviewReason": "Structured salary found but period or currency is ambiguous. Conversion is withheld.",
-      "missingChecks": 26,
+      "missingChecks": 27,
       "origin": "Automatic public ATS collection"
     },
     {
@@ -1284,7 +1284,7 @@
       "exactTitle": false,
       "reviewRequired": false,
       "reviewReason": null,
-      "missingChecks": 26,
+      "missingChecks": 27,
       "origin": "Automatic public ATS collection"
     },
     {
@@ -1342,7 +1342,7 @@
       "exactTitle": false,
       "reviewRequired": true,
       "reviewReason": "Structured salary found but period or currency is ambiguous. Conversion is withheld.",
-      "missingChecks": 26,
+      "missingChecks": 27,
       "origin": "Automatic public ATS collection"
     },
     {
@@ -1383,11 +1383,11 @@
       "sourceUrl": "https://job-boards.greenhouse.io/sapienceaicorporation/jobs/4409177009",
       "extraUrl": "",
       "evidenceMethod": "Public ATS record; rule-based extraction. No salary estimates.",
-      "evidenceDate": "2026-12-14",
+      "evidenceDate": "2026-12-16",
       "salaryVerifiedAt": null,
       "postedAt": "2026-09-16T19:56:23-04:00",
       "firstSeenAt": "2026-10-20T16:33:42Z",
-      "lastSeenAt": "2026-12-14T22:45:39Z",
+      "lastSeenAt": "2026-12-16T01:15:36Z",
       "listingStatus": "Open in feed",
       "statusNote": "Present in the public job feed at the last successful source check.",
       "collection": "automatic",
@@ -1462,8 +1462,8 @@
       "scope": "Global ontology roles",
       "boardUrl": "https://jobs.lever.co/sambatv",
       "status": "OK",
-      "lastAttemptAt": "2026-12-14T22:45:39Z",
-      "lastSuccessAt": "2026-12-14T22:45:39Z",
+      "lastAttemptAt": "2026-12-16T01:15:36Z",
+      "lastSuccessAt": "2026-12-16T01:15:36Z",
       "jobCount": 0,
       "matchedCount": 0,
       "error": null
@@ -1477,9 +1477,9 @@
       "scope": "Global knowledge graph roles",
       "boardUrl": "https://job-boards.greenhouse.io/nearform",
       "status": "OK",
-      "lastAttemptAt": "2026-12-14T22:45:39Z",
-      "lastSuccessAt": "2026-12-14T22:45:39Z",
-      "jobCount": 25,
+      "lastAttemptAt": "2026-12-16T01:15:36Z",
+      "lastSuccessAt": "2026-12-16T01:15:36Z",
+      "jobCount": 19,
       "matchedCount": 0,
       "error": null
     },
@@ -1492,9 +1492,9 @@
       "scope": "Saudi metadata and semantic roles",
       "boardUrl": "https://job-boards.greenhouse.io/tamara",
       "status": "OK",
-      "lastAttemptAt": "2026-12-14T22:45:39Z",
-      "lastSuccessAt": "2026-12-14T22:45:39Z",
-      "jobCount": 38,
+      "lastAttemptAt": "2026-12-16T01:15:36Z",
+      "lastSuccessAt": "2026-12-16T01:15:36Z",
+      "jobCount": 39,
       "matchedCount": 0,
       "error": null
     },
@@ -1507,8 +1507,8 @@
       "scope": "Global knowledge graph roles",
       "boardUrl": "https://job-boards.greenhouse.io/sapienceaicorporation",
       "status": "OK",
-      "lastAttemptAt": "2026-12-14T22:45:39Z",
-      "lastSuccessAt": "2026-12-14T22:45:39Z",
+      "lastAttemptAt": "2026-12-16T01:15:36Z",
+      "lastSuccessAt": "2026-12-16T01:15:36Z",
       "jobCount": 11,
       "matchedCount": 5,
       "error": null
@@ -1521,12 +1521,12 @@
       "enabled": true,
       "scope": "Saudi / global semantic roles; recruiter client may be undisclosed",
       "boardUrl": "https://apply.workable.com/envisiones/",
-      "status": "OK",
-      "lastAttemptAt": "2026-12-14T22:45:39Z",
+      "status": "Check failed",
+      "lastAttemptAt": "2026-12-16T01:15:36Z",
       "lastSuccessAt": "2026-12-14T22:45:39Z",
-      "jobCount": 59,
-      "matchedCount": 1,
-      "error": null
+      "jobCount": null,
+      "matchedCount": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "workable-robusta",
@@ -1536,12 +1536,12 @@
       "enabled": true,
       "scope": "Saudi data / knowledge graph roles",
       "boardUrl": "https://apply.workable.com/robusta/",
-      "status": "OK",
-      "lastAttemptAt": "2026-12-14T22:45:39Z",
+      "status": "Check failed",
+      "lastAttemptAt": "2026-12-16T01:15:36Z",
       "lastSuccessAt": "2026-12-14T22:45:39Z",
-      "jobCount": 84,
-      "matchedCount": 0,
-      "error": null
+      "jobCount": null,
+      "matchedCount": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
   "reviewQueue": [
